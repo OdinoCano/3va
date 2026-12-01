@@ -137,38 +137,6 @@ criteria = "safe-to-deploy"
 version = "0.7.8"
 criteria = "safe-to-deploy"
 
-[[exemptions.asn1-rs]]
-version = "0.6.2"
-criteria = "safe-to-deploy"
-
-[[exemptions.asn1-rs]]
-version = "0.7.2"
-criteria = "safe-to-deploy"
-
-[[exemptions.asn1-rs-derive]]
-version = "0.5.1"
-criteria = "safe-to-deploy"
-
-[[exemptions.asn1-rs-derive]]
-version = "0.6.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.asn1-rs-impl]]
-version = "0.2.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.async-broadcast]]
-version = "0.7.2"
-criteria = "safe-to-deploy"
-
-[[exemptions.async-channel]]
-version = "2.5.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.async-compression]]
-version = "0.4.44"
-criteria = "safe-to-deploy"
-
 [[exemptions.async-compression]]
 version = "0.4.50"
 criteria = "safe-to-deploy"
@@ -211,10 +179,6 @@ version = "0.4.5"
 criteria = "safe-to-deploy"
 
 [[exemptions.base16ct]]
-version = "0.2.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.base16ct]]
 version = "1.0.0"
 criteria = "safe-to-deploy"
 
@@ -236,10 +200,6 @@ criteria = "safe-to-deploy"
 
 [[exemptions.bindgen]]
 version = "0.72.1"
-criteria = "safe-to-deploy"
-
-[[exemptions.bitflags]]
-version = "2.13.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.bitflags]]
@@ -277,14 +237,6 @@ criteria = "safe-to-deploy"
 
 [[exemptions.brotli-decompressor]]
 version = "4.0.3"
-criteria = "safe-to-deploy"
-
-[[exemptions.bytecheck]]
-version = "0.8.3"
-criteria = "safe-to-deploy"
-
-[[exemptions.bytecheck_derive]]
-version = "0.8.3"
 criteria = "safe-to-deploy"
 
 [[exemptions.bytemuck]]
@@ -340,46 +292,21 @@ version = "0.2.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.cc]]
-version = "1.4.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.cc]]
 version = "1.6.0"
 criteria = "safe-to-deploy"
 notes = "cargo update cc 1.4.4 -> 1.6.0 (minor); diff 20 files, +1664/-343 lines; build.rs changed: False; unsafe lines added: 3. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): build tool: spawning the C compiler is its purpose. Added Command::new('cc') and a fcntl on the stderr pipe; no network; no new dependencies."
-
-[[exemptions.ccm]]
-version = "0.5.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.cfg-if]]
-version = "1.0.4"
-criteria = "safe-to-deploy"
 
 [[exemptions.cfg-if]]
 version = "1.0.5"
 criteria = "safe-to-deploy"
 notes = "cargo update cfg-if 1.0.4 -> 1.0.5 (patch); diff 7 files, +20/-5 lines; build.rs changed: False; unsafe lines added: 0."
 
-[[exemptions.cfg-if]]
-version = "1.0.5"
-criteria = "safe-to-deploy"
-notes = "patch bump 1.0.4 -> 1.0.5; diff is version/docs only"
-
 [[exemptions.cfg_aliases]]
 version = "0.1.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.chacha20]]
-version = "0.9.1"
-criteria = "safe-to-deploy"
-
-[[exemptions.chacha20]]
 version = "0.10.2"
-criteria = "safe-to-deploy"
-
-[[exemptions.chacha20poly1305]]
-version = "0.10.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.chrono]]
@@ -395,17 +322,9 @@ version = "1.9.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.clap]]
-version = "4.6.6"
-criteria = "safe-to-deploy"
-
-[[exemptions.clap]]
 version = "4.6.7"
 criteria = "safe-to-deploy"
 notes = "cargo update clap 4.6.6 -> 4.6.7 (patch); diff 8 files, +87/-49 lines; build.rs changed: False; unsafe lines added: 0."
-
-[[exemptions.clap_builder]]
-version = "4.6.6"
-criteria = "safe-to-deploy"
 
 [[exemptions.clap_builder]]
 version = "4.6.7"
@@ -413,17 +332,9 @@ criteria = "safe-to-deploy"
 notes = "cargo update clap_builder 4.6.6 -> 4.6.7 (patch); diff 23 files, +150/-144 lines; build.rs changed: False; unsafe lines added: 0."
 
 [[exemptions.clap_derive]]
-version = "4.6.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.clap_derive]]
 version = "4.6.7"
 criteria = "safe-to-deploy"
 notes = "cargo update clap_derive 4.6.4 -> 4.6.7 (patch); diff 8 files, +135/-65 lines; build.rs changed: False; unsafe lines added: 0."
-
-[[exemptions.clap_lex]]
-version = "1.1.0"
-criteria = "safe-to-deploy"
 
 [[exemptions.clap_lex]]
 version = "1.1.1"
@@ -451,20 +362,12 @@ version = "0.9.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.compression-codecs]]
-version = "0.4.39"
-criteria = "safe-to-deploy"
-
-[[exemptions.compression-codecs]]
 version = "0.4.45"
 criteria = "safe-to-deploy"
 notes = "cargo update compression-codecs 0.4.39 -> 0.4.45 (patch); diff 11 files, +437/-13 lines; build.rs changed: False; unsafe lines added: 5. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): 5 unsafe lines for uninitialised output buffers. Adds an optional `mbrotli` dependency that is not in Cargo.lock (feature off)."
 
 [[exemptions.compression-core]]
 version = "0.4.33"
-criteria = "safe-to-deploy"
-
-[[exemptions.concurrent-queue]]
-version = "2.5.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.const-oid]]
@@ -478,11 +381,6 @@ criteria = "safe-to-deploy"
 [[exemptions.core-foundation]]
 version = "0.10.1"
 criteria = "safe-to-deploy"
-
-[[exemptions.core_detect]]
-version = "1.0.0"
-criteria = "safe-to-deploy"
-notes = "new transitive dependency introduced by cargo update (no prior version to diff). Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): New. no_std CPU feature detection, 1142 lines, 7 unsafe; no build.rs, no dependencies, no fs/net/process. Publisher thomcc (2020, ~10M downloads). Pulled in only by encoding_rs 0.8.42."
 
 [[exemptions.cow-utils]]
 version = "0.1.3"
@@ -500,26 +398,6 @@ criteria = "safe-to-deploy"
 version = "0.2.17"
 criteria = "safe-to-deploy"
 
-[[exemptions.cpufeatures]]
-version = "0.3.1"
-criteria = "safe-to-deploy"
-
-[[exemptions.crc]]
-version = "3.4.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.crc-catalog]]
-version = "2.5.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.crc32c]]
-version = "0.6.8"
-criteria = "safe-to-deploy"
-
-[[exemptions.crc32fast]]
-version = "1.5.1"
-criteria = "safe-to-deploy"
-
 [[exemptions.crc32fast]]
 version = "1.5.2"
 criteria = "safe-to-deploy"
@@ -530,17 +408,9 @@ version = "1.2.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.crossbeam-channel]]
-version = "0.5.16"
-criteria = "safe-to-deploy"
-
-[[exemptions.crossbeam-channel]]
 version = "0.5.17"
 criteria = "safe-to-deploy"
 notes = "cargo update crossbeam-channel 0.5.16 -> 0.5.17 (patch); diff 12 files, +111/-47 lines; build.rs changed: False; unsafe lines added: 0."
-
-[[exemptions.crossbeam-deque]]
-version = "0.8.7"
-criteria = "safe-to-deploy"
 
 [[exemptions.crossbeam-deque]]
 version = "0.8.8"
@@ -548,17 +418,9 @@ criteria = "safe-to-deploy"
 notes = "cargo update crossbeam-deque 0.8.7 -> 0.8.8 (patch); diff 6 files, +85/-51 lines; build.rs changed: True; unsafe lines added: 3. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): build.rs only reads TARGET to detect the x86_64-unknown-linux-gnutsan target; 3 unsafe fns in the internal buffer."
 
 [[exemptions.crossbeam-epoch]]
-version = "0.9.8"
-criteria = "safe-to-deploy"
-
-[[exemptions.crossbeam-epoch]]
 version = "0.9.21"
 criteria = "safe-to-deploy"
 notes = "cargo update crossbeam-epoch 0.9.20 -> 0.9.21 (patch); diff 9 files, +62/-33 lines; build.rs changed: True; unsafe lines added: 0. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): build.rs only reads TARGET to detect the tsan target; no unsafe added."
-
-[[exemptions.crossbeam-utils]]
-version = "0.8.22"
-criteria = "safe-to-deploy"
 
 [[exemptions.crossbeam-utils]]
 version = "0.8.23"
@@ -566,17 +428,8 @@ criteria = "safe-to-deploy"
 notes = "cargo update crossbeam-utils 0.8.22 -> 0.8.23 (patch); diff 9 files, +46/-23 lines; build.rs changed: True; unsafe lines added: 2. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): build.rs only reads TARGET to detect the tsan target; 2 unsafe lines in sharded_lock."
 
 [[exemptions.crypto-bigint]]
-version = "0.5.5"
+version = "0.7.11"
 criteria = "safe-to-deploy"
-
-[[exemptions.crypto-bigint]]
-version = "0.7.5"
-criteria = "safe-to-deploy"
-
-[[exemptions.crypto-bigint]]
-version = "0.7.10"
-criteria = "safe-to-deploy"
-notes = "cargo update crypto-bigint 0.7.5 -> 0.7.10 (patch; picks up the RUSTSEC-2026-0387 fix); diff 64 files, +1767/-1034 lines; build.rs changed: False; unsafe lines added: 0. Reviewed 2026-10-26 (diff scan + targeted read; NOT a line-by-line audit): constant-time fixes in UintRef equality and borrowing_sub, ctutils-based primitives; no new unsafe."
 
 [[exemptions.crypto-common]]
 version = "0.1.7"
@@ -599,30 +452,11 @@ version = "0.10.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.ctutils]]
-version = "0.4.2"
-criteria = "safe-to-deploy"
-
-[[exemptions.ctutils]]
-version = "0.4.3"
-criteria = "safe-to-deploy"
-notes = "cargo update ctutils 0.4.2 -> 0.4.3 (patch); diff 9 files, +38/-42 lines; build.rs changed: False; unsafe lines added: 1. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): adds #![forbid(unsafe_code)]; no build.rs."
-
-[[exemptions.ctutils]]
-version = "0.4.5"
-criteria = "safe-to-deploy"
-notes = "cargo update ctutils 0.4.3 -> 0.4.5 for RUSTSEC-2026-0385 (non-constant-time mask generation and u128 comparisons; fixed in >= 0.4.4); diff of src/choice.rs, lib.rs, traits/ct_gt.rs, ct_lt.rs and tests, 233 changed lines; no build.rs, no new dependencies, no unsafe/asm/extern/std/fs/net in the added lines. Reviewed 2026-10-23 (diff scan; NOT a line-by-line audit of the constant-time code)."
-
-[[exemptions.ctutils]]
-version = "0.4.6"
-criteria = "safe-to-deploy"
-notes = "cargo update ctutils 0.4.5 -> 0.4.6 (patch, pulled by crypto-bigint 0.7.10); diff 8 files, +129/-15 lines; build.rs changed: False; unsafe lines added: 0. Reviewed 2026-10-26 (diff scan + targeted read; NOT a line-by-line audit): constant-time primitive fixes in src/primitives.rs; no new unsafe."
-
-[[exemptions.curve25519-dalek]]
-version = "4.1.3"
+version = "0.4.8"
 criteria = "safe-to-deploy"
 
 [[exemptions.curve25519-dalek]]
-version = "5.0.0"
+version = "5.1.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.curve25519-dalek-derive]]
@@ -642,21 +476,9 @@ version = "0.13.5"
 criteria = "safe-to-deploy"
 
 [[exemptions.der]]
-version = "0.8.1"
-criteria = "safe-to-deploy"
-
-[[exemptions.der]]
 version = "0.8.2"
 criteria = "safe-to-deploy"
 notes = "cargo update der 0.8.1 -> 0.8.2 (patch); diff 8 files, +102/-10 lines; build.rs changed: False; unsafe lines added: 0."
-
-[[exemptions.der-parser]]
-version = "9.0.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.der-parser]]
-version = "10.0.0"
-criteria = "safe-to-deploy"
 
 [[exemptions.des]]
 version = "0.9.0"
@@ -703,10 +525,6 @@ version = "1.0.5"
 criteria = "safe-to-deploy"
 
 [[exemptions.ecdsa]]
-version = "0.16.9"
-criteria = "safe-to-deploy"
-
-[[exemptions.ecdsa]]
 version = "0.17.0"
 criteria = "safe-to-deploy"
 
@@ -719,26 +537,13 @@ version = "3.0.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.either]]
-version = "1.18.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.either]]
 version = "1.19.0"
 criteria = "safe-to-deploy"
 notes = "cargo update either 1.18.0 -> 1.19.0 (minor); diff 5 files, +60/-2 lines; build.rs changed: False; unsafe lines added: 0."
 
 [[exemptions.elliptic-curve]]
-version = "0.13.8"
-criteria = "safe-to-deploy"
-
-[[exemptions.elliptic-curve]]
 version = "0.14.1"
 criteria = "safe-to-deploy"
-
-[[exemptions.encoding_rs]]
-version = "0.8.42"
-criteria = "safe-to-deploy"
-notes = "cargo update encoding_rs 0.8.35 -> 0.8.42 (patch); diff 94 files, +2650/-372251 lines; build.rs changed: True; unsafe lines added: 38. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): build.rs only sets a cfg via rustversion. New dependencies: multiversion_no_op (no-op proc macro, 6 lines, same author), rustversion (already in tree), scopeguard. Edition 2024; ~36 unsafe lines (SIMD); the diff removes ~372k lines of test data. Pulled in by reqwest and wasmtime."
 
 [[exemptions.enum_dispatch]]
 version = "0.3.13"
@@ -753,28 +558,12 @@ version = "0.1.0"
 criteria = "safe-to-deploy"
 notes = "new transitive dependency introduced by cargo update (no prior version to diff). Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): New. SIMD JSON/HTML escaping, 2188 lines, 83 unsafe (intrinsics); no build.rs, no dependencies, no fs/net/process. Publisher Brooooooklyn (napi-rs; also json-escape-simd). Published 2026-09-12, ~81k downloads. Pulled in via json-escape-simd by oxc_sourcemap."
 
-[[exemptions.event-listener]]
-version = "5.4.2"
-criteria = "safe-to-deploy"
-
-[[exemptions.event-listener-strategy]]
-version = "0.5.4"
-criteria = "safe-to-deploy"
-
 [[exemptions.fastrand]]
 version = "2.5.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.ff]]
-version = "0.13.1"
-criteria = "safe-to-deploy"
-
-[[exemptions.ff]]
 version = "0.14.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.fiat-crypto]]
-version = "0.2.9"
 criteria = "safe-to-deploy"
 
 [[exemptions.fiat-crypto]]
@@ -786,16 +575,16 @@ version = "0.2.29"
 criteria = "safe-to-deploy"
 
 [[exemptions.find-msvc-tools]]
-version = "0.1.11"
-criteria = "safe-to-deploy"
-
-[[exemptions.find-msvc-tools]]
 version = "0.1.14"
 criteria = "safe-to-deploy"
 notes = "cargo update find-msvc-tools 0.1.11 -> 0.1.14 (patch); diff 11 files, +174/-167 lines; build.rs changed: False; unsafe lines added: 6. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): Windows only: links LoadLibraryA from kernel32; 6 unsafe lines; no network."
 
 [[exemptions.flate2]]
 version = "1.1.10"
+criteria = "safe-to-deploy"
+
+[[exemptions.form_urlencoded]]
+version = "1.2.3"
 criteria = "safe-to-deploy"
 
 [[exemptions.fs-set-times]]
@@ -814,34 +603,6 @@ criteria = "safe-to-deploy"
 version = "0.2.1"
 criteria = "safe-to-deploy"
 
-[[exemptions.futures]]
-version = "0.3.34"
-criteria = "safe-to-deploy"
-
-[[exemptions.futures-channel]]
-version = "0.3.34"
-criteria = "safe-to-deploy"
-
-[[exemptions.futures-core]]
-version = "0.3.34"
-criteria = "safe-to-deploy"
-
-[[exemptions.futures-executor]]
-version = "0.3.34"
-criteria = "safe-to-deploy"
-
-[[exemptions.futures-io]]
-version = "0.3.34"
-criteria = "safe-to-deploy"
-
-[[exemptions.futures-macro]]
-version = "0.3.34"
-criteria = "safe-to-deploy"
-
-[[exemptions.futures-sink]]
-version = "0.3.34"
-criteria = "safe-to-deploy"
-
 [[exemptions.futures-task]]
 version = "0.3.34"
 criteria = "safe-to-deploy"
@@ -852,10 +613,6 @@ criteria = "safe-to-deploy"
 
 [[exemptions.generic-array]]
 version = "0.14.7"
-criteria = "safe-to-deploy"
-
-[[exemptions.generic-array]]
-version = "1.4.5"
 criteria = "safe-to-deploy"
 
 [[exemptions.getrandom]]
@@ -887,19 +644,11 @@ version = "0.4.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.group]]
-version = "0.13.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.group]]
 version = "0.14.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.gzip-header]]
 version = "1.1.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.h2]]
-version = "0.4.19"
 criteria = "safe-to-deploy"
 
 [[exemptions.h2]]
@@ -912,15 +661,11 @@ version = "0.14.5"
 criteria = "safe-to-deploy"
 
 [[exemptions.hashlink]]
-version = "0.7.0"
+version = "0.12.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.hex-literal]]
 version = "1.1.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.hickory-net]]
-version = "0.26.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.hickory-net]]
@@ -929,26 +674,14 @@ criteria = "safe-to-deploy"
 notes = "cargo update hickory-net 0.26.2 -> 0.26.3 (patch); diff 4 files, +65/-33 lines; build.rs changed: False; unsafe lines added: 0."
 
 [[exemptions.hickory-proto]]
-version = "0.26.2"
-criteria = "safe-to-deploy"
-
-[[exemptions.hickory-proto]]
 version = "0.26.3"
 criteria = "safe-to-deploy"
 notes = "cargo update hickory-proto 0.26.2 -> 0.26.3 (patch); diff 2 files, +123/-3 lines; build.rs changed: False; unsafe lines added: 0."
 
 [[exemptions.hickory-resolver]]
-version = "0.26.2"
-criteria = "safe-to-deploy"
-
-[[exemptions.hickory-resolver]]
 version = "0.26.3"
 criteria = "safe-to-deploy"
 notes = "cargo update hickory-resolver 0.26.2 -> 0.26.3 (patch); diff 4 files, +18/-10 lines; build.rs changed: False; unsafe lines added: 0."
-
-[[exemptions.hkdf]]
-version = "0.12.4"
-criteria = "safe-to-deploy"
 
 [[exemptions.hkdf]]
 version = "0.13.0"
@@ -983,26 +716,14 @@ version = "1.10.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.hybrid-array]]
-version = "0.4.14"
-criteria = "safe-to-deploy"
-
-[[exemptions.hybrid-array]]
 version = "0.4.15"
 criteria = "safe-to-deploy"
 notes = "cargo update hybrid-array 0.4.14 -> 0.4.15 (patch); diff 4 files, +9/-2 lines; build.rs changed: False; unsafe lines added: 0."
 
 [[exemptions.hyper]]
-version = "1.11.1"
-criteria = "safe-to-deploy"
-
-[[exemptions.hyper]]
 version = "1.12.0"
 criteria = "safe-to-deploy"
 notes = "cargo update hyper 1.11.1 -> 1.12.0 (minor); diff 30 files, +1015/-521 lines; build.rs changed: False; unsafe lines added: 0."
-
-[[exemptions.hyper-rustls]]
-version = "0.27.9"
-criteria = "safe-to-deploy"
 
 [[exemptions.hyper-rustls]]
 version = "0.27.10"
@@ -1015,10 +736,6 @@ criteria = "safe-to-deploy"
 
 [[exemptions.hyper-tls]]
 version = "0.6.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.hyper-util]]
-version = "0.1.20"
 criteria = "safe-to-deploy"
 
 [[exemptions.hyper-util]]
@@ -1101,10 +818,6 @@ version = "1.9.3"
 criteria = "safe-to-deploy"
 
 [[exemptions.indexmap]]
-version = "2.14.1"
-criteria = "safe-to-deploy"
-
-[[exemptions.indexmap]]
 version = "2.14.2"
 criteria = "safe-to-deploy"
 notes = "cargo update indexmap 2.14.1 -> 2.14.2 (patch); diff 5 files, +151/-40 lines; build.rs changed: False; unsafe lines added: 0."
@@ -1135,10 +848,6 @@ criteria = "safe-to-deploy"
 
 [[exemptions.ipconfig]]
 version = "0.3.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.ipnet]]
-version = "2.12.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.ipnet]]
@@ -1187,17 +896,9 @@ version = "0.1.35"
 criteria = "safe-to-deploy"
 
 [[exemptions.js-sys]]
-version = "0.3.104"
-criteria = "safe-to-deploy"
-
-[[exemptions.js-sys]]
 version = "0.3.106"
 criteria = "safe-to-deploy"
 notes = "cargo update js-sys 0.3.104 -> 0.3.106 (patch); diff 6 files, +406/-13 lines; build.rs changed: False; unsafe lines added: 9. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): wasm-only; 9 extern C declarations; version pinned to the matching wasm-bindgen."
-
-[[exemptions.json-escape-simd]]
-version = "3.1.1"
-criteria = "safe-to-deploy"
 
 [[exemptions.json-escape-simd]]
 version = "3.1.2"
@@ -1233,11 +934,6 @@ criteria = "safe-to-deploy"
 version = "0.2.189"
 criteria = "safe-to-deploy"
 
-[[exemptions.libc]]
-version = "0.2.190"
-criteria = "safe-to-deploy"
-notes = "cargo update libc 0.2.189 -> 0.2.190 (patch); diff 237 files, +8632/-6152 lines; build.rs changed: True; unsafe lines added: 176. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): build.rs refactors its cfg list (no process, network or file writes seen); the ~175 new unsafe lines are extern declarations."
-
 [[exemptions.libffi]]
 version = "3.2.0"
 criteria = "safe-to-deploy"
@@ -1259,16 +955,12 @@ version = "0.1.49"
 criteria = "safe-to-deploy"
 
 [[exemptions.libredox]]
-version = "0.1.23"
-criteria = "safe-to-deploy"
-
-[[exemptions.libredox]]
 version = "0.1.25"
 criteria = "safe-to-deploy"
 notes = "cargo update libredox 0.1.23 -> 0.1.25 (patch); diff 3 files, +26/-2 lines; build.rs changed: False; unsafe lines added: 1. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): 1 `unsafe impl Plain for Rlimit`; Redox OS only."
 
 [[exemptions.libsqlite3-sys]]
-version = "0.30.1"
+version = "0.39.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.linux-raw-sys]]
@@ -1319,10 +1011,6 @@ criteria = "safe-to-deploy"
 version = "0.6.6"
 criteria = "safe-to-deploy"
 
-[[exemptions.memoffset]]
-version = "0.9.1"
-criteria = "safe-to-deploy"
-
 [[exemptions.mimalloc]]
 version = "0.1.52"
 criteria = "safe-to-deploy"
@@ -1344,10 +1032,6 @@ version = "0.8.11"
 criteria = "safe-to-deploy"
 
 [[exemptions.mio]]
-version = "1.2.3"
-criteria = "safe-to-deploy"
-
-[[exemptions.mio]]
 version = "1.2.4"
 criteria = "safe-to-deploy"
 notes = "cargo update mio 1.2.3 -> 1.2.4 (patch); diff 6 files, +33/-41 lines; build.rs changed: False; unsafe lines added: 0."
@@ -1366,19 +1050,6 @@ criteria = "safe-to-deploy"
 
 [[exemptions.moka]]
 version = "0.12.16"
-criteria = "safe-to-deploy"
-
-[[exemptions.multiversion_no_op]]
-version = "1.0.0"
-criteria = "safe-to-deploy"
-notes = "new transitive dependency introduced by cargo update (no prior version to diff). Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): New. proc macro that returns its input unchanged (6 lines); no build.rs, no dependencies, no unsafe. Publisher hsivonen, who also publishes encoding_rs. Pulled in only by encoding_rs 0.8.42."
-
-[[exemptions.munge]]
-version = "0.4.7"
-criteria = "safe-to-deploy"
-
-[[exemptions.munge_macro]]
-version = "0.4.7"
 criteria = "safe-to-deploy"
 
 [[exemptions.native-tls]]
@@ -1417,10 +1088,6 @@ criteria = "safe-to-deploy"
 version = "0.8.6"
 criteria = "safe-to-deploy"
 
-[[exemptions.num-conv]]
-version = "0.2.2"
-criteria = "safe-to-deploy"
-
 [[exemptions.num-format]]
 version = "0.4.4"
 criteria = "safe-to-deploy"
@@ -1435,14 +1102,6 @@ criteria = "safe-to-deploy"
 
 [[exemptions.object]]
 version = "0.36.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.oid-registry]]
-version = "0.7.1"
-criteria = "safe-to-deploy"
-
-[[exemptions.oid-registry]]
-version = "0.8.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.once_cell]]
@@ -1578,15 +1237,7 @@ version = "0.132.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.p256]]
-version = "0.13.2"
-criteria = "safe-to-deploy"
-
-[[exemptions.p256]]
 version = "0.14.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.p384]]
-version = "0.13.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.p384]]
@@ -1595,10 +1246,6 @@ criteria = "safe-to-deploy"
 
 [[exemptions.p521]]
 version = "0.14.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.pageant]]
-version = "0.2.3"
 criteria = "safe-to-deploy"
 
 [[exemptions.pageant]]
@@ -1632,10 +1279,6 @@ criteria = "safe-to-deploy"
 
 [[exemptions.pbkdf2]]
 version = "0.13.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.pem]]
-version = "4.0.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.pem-rfc7468]]
@@ -1679,7 +1322,7 @@ version = "0.7.5"
 criteria = "safe-to-deploy"
 
 [[exemptions.pkcs1]]
-version = "0.8.0-rc.4"
+version = "0.8.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.pkcs5]]
@@ -1692,14 +1335,6 @@ criteria = "safe-to-deploy"
 
 [[exemptions.pkcs8]]
 version = "0.11.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.pkg-config]]
-version = "0.3.34"
-criteria = "safe-to-deploy"
-
-[[exemptions.poly1305]]
-version = "0.8.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.poly1305]]
@@ -1739,10 +1374,6 @@ version = "0.14.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.primeorder]]
-version = "0.13.6"
-criteria = "safe-to-deploy"
-
-[[exemptions.primeorder]]
 version = "0.14.0"
 criteria = "safe-to-deploy"
 
@@ -1758,18 +1389,6 @@ criteria = "safe-to-deploy"
 version = "0.8.0"
 criteria = "safe-to-deploy"
 
-[[exemptions.ptr_meta]]
-version = "0.3.2"
-criteria = "safe-to-deploy"
-
-[[exemptions.ptr_meta_derive]]
-version = "0.3.2"
-criteria = "safe-to-deploy"
-
-[[exemptions.quinn-udp]]
-version = "0.6.1"
-criteria = "safe-to-deploy"
-
 [[exemptions.r-efi]]
 version = "5.3.0"
 criteria = "safe-to-deploy"
@@ -1778,16 +1397,8 @@ criteria = "safe-to-deploy"
 version = "6.0.0"
 criteria = "safe-to-deploy"
 
-[[exemptions.rancor]]
-version = "0.1.3"
-criteria = "safe-to-deploy"
-
 [[exemptions.rand]]
 version = "0.8.8"
-criteria = "safe-to-deploy"
-
-[[exemptions.rand]]
-version = "0.10.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.rand]]
@@ -1805,10 +1416,6 @@ criteria = "safe-to-deploy"
 
 [[exemptions.rayon-core]]
 version = "1.13.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.rcgen]]
-version = "0.14.10"
 criteria = "safe-to-deploy"
 
 [[exemptions.redox_syscall]]
@@ -1835,10 +1442,6 @@ criteria = "safe-to-deploy"
 version = "0.8.11"
 criteria = "safe-to-deploy"
 
-[[exemptions.rend]]
-version = "0.5.4"
-criteria = "safe-to-deploy"
-
 [[exemptions.reqwest]]
 version = "0.12.28"
 criteria = "safe-to-deploy"
@@ -1849,10 +1452,6 @@ criteria = "safe-to-deploy"
 
 [[exemptions.resolv-conf]]
 version = "0.7.6"
-criteria = "safe-to-deploy"
-
-[[exemptions.rfc6979]]
-version = "0.4.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.rfc6979]]
@@ -1867,14 +1466,6 @@ criteria = "safe-to-deploy"
 version = "0.17.14"
 criteria = "safe-to-deploy"
 
-[[exemptions.rkyv]]
-version = "0.8.18"
-criteria = "safe-to-deploy"
-
-[[exemptions.rkyv_derive]]
-version = "0.8.18"
-criteria = "safe-to-deploy"
-
 [[exemptions.ropey]]
 version = "1.6.1"
 criteria = "safe-to-deploy"
@@ -1884,79 +1475,19 @@ version = "0.9.10"
 criteria = "safe-to-deploy"
 
 [[exemptions.rsa]]
-version = "0.10.0-rc.18"
+version = "0.10.0"
 criteria = "safe-to-deploy"
 
-[[exemptions.rtc]]
-version = "0.20.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.rtc-datachannel]]
-version = "0.20.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.rtc-dtls]]
-version = "0.20.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.rtc-ice]]
-version = "0.20.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.rtc-interceptor]]
-version = "0.20.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.rtc-interceptor-derive]]
-version = "0.20.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.rtc-mdns]]
-version = "0.20.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.rtc-media]]
-version = "0.20.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.rtc-rtcp]]
-version = "0.20.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.rtc-rtp]]
-version = "0.20.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.rtc-sctp]]
-version = "0.20.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.rtc-sdp]]
-version = "0.20.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.rtc-shared]]
-version = "0.20.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.rtc-srtp]]
-version = "0.20.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.rtc-stun]]
-version = "0.20.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.rtc-turn]]
-version = "0.20.4"
+[[exemptions.rsqlite-vfs]]
+version = "0.2.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.rusqlite]]
-version = "0.32.1"
+version = "0.41.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.russh]]
-version = "0.64.1"
+version = "0.65.4"
 criteria = "safe-to-deploy"
 
 [[exemptions.russh-cryptovec]]
@@ -1979,16 +1510,8 @@ criteria = "safe-to-deploy"
 version = "2.1.3"
 criteria = "safe-to-deploy"
 
-[[exemptions.rusticata-macros]]
-version = "4.1.0"
-criteria = "safe-to-deploy"
-
 [[exemptions.rustix]]
 version = "0.38.44"
-criteria = "safe-to-deploy"
-
-[[exemptions.rustix]]
-version = "1.1.4"
 criteria = "safe-to-deploy"
 
 [[exemptions.rustix]]
@@ -1999,11 +1522,6 @@ notes = "cargo update rustix 1.1.4 -> 1.1.5 (patch); diff 53 files, +403/-320 li
 [[exemptions.rustls]]
 version = "0.23.37"
 criteria = "safe-to-deploy"
-
-[[exemptions.rustls]]
-version = "0.23.46"
-criteria = "safe-to-deploy"
-notes = "cargo update rustls 0.23.45 -> 0.23.46 (patch; fixes RUSTSEC-2026-0346/0347/0348/0349); diff 25 files, +1079/-164 lines (TLS 1.3 client/server, ECH, cert compression limits, Debug redaction, tests); build.rs changed: False; unsafe lines added: 0; no new dependencies, no fs/process/net additions."
 
 [[exemptions.rustls-native-certs]]
 version = "0.7.3"
@@ -2023,10 +1541,6 @@ criteria = "safe-to-deploy"
 
 [[exemptions.rustls-webpki]]
 version = "0.103.13"
-criteria = "safe-to-deploy"
-
-[[exemptions.rustls-webpki]]
-version = "0.103.16"
 criteria = "safe-to-deploy"
 
 [[exemptions.rustversion]]
@@ -2049,10 +1563,6 @@ criteria = "safe-to-deploy"
 version = "1.0.6"
 criteria = "safe-to-deploy"
 
-[[exemptions.sansio]]
-version = "1.0.1"
-criteria = "safe-to-deploy"
-
 [[exemptions.schannel]]
 version = "0.1.29"
 criteria = "safe-to-deploy"
@@ -2067,10 +1577,6 @@ criteria = "safe-to-deploy"
 
 [[exemptions.scrypt]]
 version = "0.12.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.sec1]]
-version = "0.7.3"
 criteria = "safe-to-deploy"
 
 [[exemptions.sec1]]
@@ -2178,20 +1684,12 @@ version = "1.2.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.siphasher]]
-version = "1.0.3"
-criteria = "safe-to-deploy"
-
-[[exemptions.siphasher]]
 version = "1.0.4"
 criteria = "safe-to-deploy"
 notes = "cargo update siphasher 1.0.3 -> 1.0.4 (patch); diff 4 files, +230/-9 lines; build.rs changed: False; unsafe lines added: 0."
 
 [[exemptions.slab]]
 version = "0.4.12"
-criteria = "safe-to-deploy"
-
-[[exemptions.smallvec]]
-version = "1.16.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.smallvec]]
@@ -2220,16 +1718,16 @@ version = "0.7.3"
 criteria = "safe-to-deploy"
 
 [[exemptions.spki]]
-version = "0.8.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.spki]]
 version = "0.8.1"
 criteria = "safe-to-deploy"
 notes = "cargo update spki 0.8.0 -> 0.8.1 (patch); diff 5 files, +53/-6 lines; build.rs changed: False; unsafe lines added: 0."
 
 [[exemptions.sponge-cursor]]
 version = "0.1.0"
+criteria = "safe-to-deploy"
+
+[[exemptions.sqlite-wasm-rs]]
+version = "0.6.3"
 criteria = "safe-to-deploy"
 
 [[exemptions.ssh-cipher]]
@@ -2241,7 +1739,7 @@ version = "0.3.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.ssh-key]]
-version = "0.7.0-rc.11"
+version = "0.7.0-rc.12"
 criteria = "safe-to-deploy"
 
 [[exemptions.stable_deref_trait]]
@@ -2256,10 +1754,6 @@ criteria = "safe-to-deploy"
 version = "0.1.1"
 criteria = "safe-to-deploy"
 
-[[exemptions.substring]]
-version = "1.4.5"
-criteria = "safe-to-deploy"
-
 [[exemptions.subtle]]
 version = "2.6.1"
 criteria = "safe-to-deploy"
@@ -2269,17 +1763,9 @@ version = "2.0.119"
 criteria = "safe-to-deploy"
 
 [[exemptions.syn]]
-version = "3.0.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.syn]]
 version = "3.0.6"
 criteria = "safe-to-deploy"
 notes = "cargo update syn 3.0.4 -> 3.0.6 (patch); diff 7 files, +70/-18 lines; build.rs changed: False; unsafe lines added: 0."
-
-[[exemptions.sync_wrapper]]
-version = "1.0.2"
-criteria = "safe-to-deploy"
 
 [[exemptions.synstructure]]
 version = "0.14.0"
@@ -2336,20 +1822,12 @@ version = "1.0.69"
 criteria = "safe-to-deploy"
 
 [[exemptions.thiserror]]
-version = "2.0.20"
-criteria = "safe-to-deploy"
-
-[[exemptions.thiserror]]
 version = "2.0.21"
 criteria = "safe-to-deploy"
 notes = "cargo update thiserror 2.0.20 -> 2.0.21 (patch); diff 17 files, +65/-58 lines; build.rs changed: False; unsafe lines added: 0."
 
 [[exemptions.thiserror-impl]]
 version = "1.0.69"
-criteria = "safe-to-deploy"
-
-[[exemptions.thiserror-impl]]
-version = "2.0.20"
 criteria = "safe-to-deploy"
 
 [[exemptions.thiserror-impl]]
@@ -2361,18 +1839,6 @@ notes = "cargo update thiserror-impl 2.0.20 -> 2.0.21 (patch); diff 3 files, +36
 version = "1.1.10"
 criteria = "safe-to-deploy"
 
-[[exemptions.time]]
-version = "0.3.55"
-criteria = "safe-to-deploy"
-
-[[exemptions.time-core]]
-version = "0.1.9"
-criteria = "safe-to-deploy"
-
-[[exemptions.time-macros]]
-version = "0.2.32"
-criteria = "safe-to-deploy"
-
 [[exemptions.timezone_provider]]
 version = "0.2.6"
 criteria = "safe-to-deploy"
@@ -2381,24 +1847,6 @@ criteria = "safe-to-deploy"
 version = "0.8.4"
 criteria = "safe-to-deploy"
 
-[[exemptions.tinyvec]]
-version = "1.12.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.tinyvec]]
-version = "1.13.3"
-criteria = "safe-to-deploy"
-notes = "cargo update tinyvec 1.12.0 -> 1.13.3 (minor); diff 19 files, +789/-20 lines; build.rs changed: False; unsafe lines added: 0."
-
-[[exemptions.tokio]]
-version = "1.53.1"
-criteria = "safe-to-deploy"
-
-[[exemptions.tokio]]
-version = "1.53.2"
-criteria = "safe-to-deploy"
-notes = "cargo update tokio 1.53.1 -> 1.53.2 (patch); diff 62 files, +1457/-407 lines; build.rs changed: False; unsafe lines added: 8. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): 8 unsafe lines in internal sync/list code and a Windows-only `unsafe impl Send`; no new dependencies."
-
 [[exemptions.tokio]]
 version = "1.53.3"
 criteria = "safe-to-deploy"
@@ -2406,10 +1854,6 @@ notes = "cargo update tokio 1.53.2 -> 1.53.3 for RUSTSEC-2026-0386 (AsyncFd::new
 
 [[exemptions.tokio-macros]]
 version = "2.7.2"
-criteria = "safe-to-deploy"
-
-[[exemptions.tokio-rustls]]
-version = "0.26.4"
 criteria = "safe-to-deploy"
 
 [[exemptions.tokio-rustls]]
@@ -2473,10 +1917,6 @@ criteria = "safe-to-deploy"
 version = "0.1.31"
 criteria = "safe-to-deploy"
 
-[[exemptions.tracing-core]]
-version = "0.1.36"
-criteria = "safe-to-deploy"
-
 [[exemptions.tracing-subscriber]]
 version = "0.3.23"
 criteria = "safe-to-deploy"
@@ -2493,22 +1933,10 @@ criteria = "safe-to-deploy"
 version = "1.20.1"
 criteria = "safe-to-deploy"
 
-[[exemptions.unicase]]
-version = "2.9.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.unicode-id-start]]
-version = "1.4.0"
-criteria = "safe-to-deploy"
-
 [[exemptions.unicode-id-start]]
 version = "1.5.0"
 criteria = "safe-to-deploy"
 notes = "cargo update unicode-id-start 1.4.0 -> 1.5.0 (minor); diff 22 files, +744/-585 lines; build.rs changed: False; unsafe lines added: 2. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): get_unchecked on a static lookup table (index bounded by construction)."
-
-[[exemptions.unicode-ident]]
-version = "1.0.24"
-criteria = "safe-to-deploy"
 
 [[exemptions.unicode-ident]]
 version = "1.0.26"
@@ -2527,20 +1955,12 @@ criteria = "safe-to-deploy"
 version = "0.7.1"
 criteria = "safe-to-deploy"
 
-[[exemptions.untrusted]]
-version = "0.9.0"
-criteria = "safe-to-deploy"
-
 [[exemptions.ureq]]
 version = "2.12.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.url]]
-version = "2.5.8"
-criteria = "safe-to-deploy"
-
-[[exemptions.uuid]]
-version = "1.26.0"
+version = "2.5.9"
 criteria = "safe-to-deploy"
 
 [[exemptions.uuid]]
@@ -2568,21 +1988,8 @@ criteria = "safe-to-deploy"
 version = "2.5.0"
 criteria = "safe-to-deploy"
 
-[[exemptions.want]]
-version = "0.3.1"
-criteria = "safe-to-deploy"
-
-[[exemptions.want]]
-version = "0.3.2"
-criteria = "safe-to-deploy"
-notes = "cargo update want 0.3.1 -> 0.3.2 (patch); diff 3 files, +46/-2 lines; build.rs changed: False; unsafe lines added: 0."
-
 [[exemptions.wasi]]
 version = "0.11.1+wasi-snapshot-preview1"
-criteria = "safe-to-deploy"
-
-[[exemptions.wasm-bindgen]]
-version = "0.2.127"
 criteria = "safe-to-deploy"
 
 [[exemptions.wasm-bindgen]]
@@ -2591,17 +1998,9 @@ criteria = "safe-to-deploy"
 notes = "cargo update wasm-bindgen 0.2.127 -> 0.2.129 (patch); diff 10 files, +189/-28 lines; build.rs changed: True; unsafe lines added: 3. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): wasm-only; build.rs change is a comment typo; version pinned to wasm-bindgen-macro-support/shared =0.2.129."
 
 [[exemptions.wasm-bindgen-futures]]
-version = "0.4.77"
-criteria = "safe-to-deploy"
-
-[[exemptions.wasm-bindgen-futures]]
 version = "0.4.79"
 criteria = "safe-to-deploy"
 notes = "cargo update wasm-bindgen-futures 0.4.77 -> 0.4.79 (patch); diff 4 files, +239/-8 lines; build.rs changed: False; unsafe lines added: 0."
-
-[[exemptions.wasm-bindgen-macro]]
-version = "0.2.127"
-criteria = "safe-to-deploy"
 
 [[exemptions.wasm-bindgen-macro]]
 version = "0.2.129"
@@ -2609,53 +2008,17 @@ criteria = "safe-to-deploy"
 notes = "cargo update wasm-bindgen-macro 0.2.127 -> 0.2.129 (patch); diff 4 files, +23/-9 lines; build.rs changed: False; unsafe lines added: 0."
 
 [[exemptions.wasm-bindgen-macro-support]]
-version = "0.2.127"
-criteria = "safe-to-deploy"
-
-[[exemptions.wasm-bindgen-macro-support]]
 version = "0.2.129"
 criteria = "safe-to-deploy"
 notes = "cargo update wasm-bindgen-macro-support 0.2.127 -> 0.2.129 (patch); diff 9 files, +3563/-361 lines; build.rs changed: False; unsafe lines added: 14. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): proc macro (3.5k lines added, 14 unsafe in generated code); no network or process access."
-
-[[exemptions.wasm-bindgen-shared]]
-version = "0.2.127"
-criteria = "safe-to-deploy"
 
 [[exemptions.wasm-bindgen-shared]]
 version = "0.2.129"
 criteria = "safe-to-deploy"
 notes = "cargo update wasm-bindgen-shared 0.2.127 -> 0.2.129 (patch); diff 5 files, +96/-19 lines; build.rs changed: True; unsafe lines added: 0. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): build.rs hashes this crate's own src/lib.rs and src/tys.rs (reads inside CARGO_MANIFEST_DIR only)."
 
-[[exemptions.wasm-encoder]]
-version = "0.261.0"
-criteria = "safe-to-deploy"
-notes = "cargo update wasm-encoder 0.258.0 -> 0.261.0 (minor); diff 9 files, +175/-74 lines; build.rs changed: False; unsafe lines added: 0."
-
-[[exemptions.wasmparser]]
-version = "0.261.0"
-criteria = "safe-to-deploy"
-notes = "cargo update wasmparser 0.258.0 -> 0.261.0 (minor); diff 28 files, +2776/-648 lines; build.rs changed: False; unsafe lines added: 0."
-
 [[exemptions.wasmtime-internal-asm-macros]]
-version = "36.0.18"
-criteria = "safe-to-deploy"
-
-[[exemptions.wasmtime-internal-asm-macros]]
-version = "36.0.19"
-criteria = "safe-to-deploy"
-
-[[exemptions.wast]]
-version = "261.0.0"
-criteria = "safe-to-deploy"
-notes = "cargo update wast 258.0.0 -> 261.0.0 (major); diff 20 files, +2126/-1684 lines; build.rs changed: False; unsafe lines added: 0."
-
-[[exemptions.wat]]
-version = "1.261.0"
-criteria = "safe-to-deploy"
-notes = "cargo update wat 1.258.0 -> 1.261.0 (minor); diff 2 files, +4/-7 lines; build.rs changed: False; unsafe lines added: 0."
-
-[[exemptions.web-sys]]
-version = "0.3.104"
+version = "36.0.23"
 criteria = "safe-to-deploy"
 
 [[exemptions.web-sys]]
@@ -2668,15 +2031,7 @@ version = "0.26.11"
 criteria = "safe-to-deploy"
 
 [[exemptions.webpki-roots]]
-version = "1.0.9"
-criteria = "safe-to-deploy"
-
-[[exemptions.webpki-roots]]
 version = "1.0.10"
-criteria = "safe-to-deploy"
-
-[[exemptions.webrtc]]
-version = "0.20.4"
 criteria = "safe-to-deploy"
 
 [[exemptions.which]]
@@ -2754,11 +2109,6 @@ criteria = "safe-to-deploy"
 [[exemptions.windows-sys]]
 version = "0.52.0"
 criteria = "safe-to-deploy"
-
-[[exemptions.windows-sys]]
-version = "0.59.0"
-criteria = "safe-to-deploy"
-notes = "new transitive dependency introduced by cargo update (no prior version to diff). Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): New version 0.59.0. Published by Kenny Kerr (Microsoft); Windows targets only."
 
 [[exemptions.windows-sys]]
 version = "0.60.2"
@@ -2900,28 +2250,8 @@ criteria = "safe-to-deploy"
 version = "0.6.4"
 criteria = "safe-to-deploy"
 
-[[exemptions.x25519-dalek]]
-version = "2.0.1"
-criteria = "safe-to-deploy"
-
-[[exemptions.x509-parser]]
-version = "0.16.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.x509-parser]]
-version = "0.18.1"
-criteria = "safe-to-deploy"
-
-[[exemptions.yasna]]
-version = "0.6.0"
-criteria = "safe-to-deploy"
-
 [[exemptions.yoke]]
 version = "0.8.3"
-criteria = "safe-to-deploy"
-
-[[exemptions.yoke-derive]]
-version = "0.8.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.yoke-derive]]
@@ -2930,17 +2260,9 @@ criteria = "safe-to-deploy"
 notes = "cargo update yoke-derive 0.8.2 -> 0.8.4 (patch); diff 3 files, +20/-16 lines; build.rs changed: False; unsafe lines added: 0."
 
 [[exemptions.zerocopy]]
-version = "0.8.56"
-criteria = "safe-to-deploy"
-
-[[exemptions.zerocopy]]
 version = "0.8.62"
 criteria = "safe-to-deploy"
 notes = "cargo update zerocopy 0.8.56 -> 0.8.62 (patch); diff 223 files, +11724/-4287 lines; build.rs changed: True; unsafe lines added: 108. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): build.rs only adds check-cfg lines; the unsafe is the crate's purpose (transmute-based casts)."
-
-[[exemptions.zerocopy-derive]]
-version = "0.8.56"
-criteria = "safe-to-deploy"
 
 [[exemptions.zerocopy-derive]]
 version = "0.8.62"
@@ -2952,26 +2274,9 @@ version = "0.1.8"
 criteria = "safe-to-deploy"
 
 [[exemptions.zerofrom-derive]]
-version = "0.1.7"
-criteria = "safe-to-deploy"
-
-[[exemptions.zerofrom-derive]]
 version = "0.1.8"
 criteria = "safe-to-deploy"
 notes = "cargo update zerofrom-derive 0.1.7 -> 0.1.8 (patch); diff 3 files, +21/-18 lines; build.rs changed: False; unsafe lines added: 0."
-
-[[exemptions.zeroize]]
-version = "1.9.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.zeroize]]
-version = "1.9.1"
-criteria = "safe-to-deploy"
-notes = "cargo update zeroize 1.9.0 -> 1.9.1 (patch); diff 9 files, +79/-43 lines; build.rs changed: False; unsafe lines added: 2. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): 1 volatile read as an optimisation barrier; no build.rs."
-
-[[exemptions.zeroize_derive]]
-version = "1.5.0"
-criteria = "safe-to-deploy"
 
 [[exemptions.zerotrie]]
 version = "0.2.5"
@@ -2983,10 +2288,6 @@ criteria = "safe-to-deploy"
 
 [[exemptions.zerovec-derive]]
 version = "0.11.6"
-criteria = "safe-to-deploy"
-
-[[exemptions.zlib-rs]]
-version = "0.6.7"
 criteria = "safe-to-deploy"
 
 [[exemptions.zlib-rs]]
@@ -3007,22 +2308,9 @@ version = "0.13.3"
 criteria = "safe-to-deploy"
 
 [[exemptions.zstd-safe]]
-version = "7.2.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.zstd-safe]]
 version = "7.3.0"
 criteria = "safe-to-deploy"
 notes = "cargo update zstd-safe 7.2.4 -> 7.3.0 (minor); diff 6 files, +53/-193 lines; build.rs changed: False; unsafe lines added: 3. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): 3 unsafe block-API fns; no build.rs."
-
-[[exemptions.zstd-sys]]
-version = "2.0.16+zstd.1.5.7"
-criteria = "safe-to-deploy"
-
-[[exemptions.zstd-sys]]
-version = "2.1.0+zstd.1.5.7"
-criteria = "safe-to-deploy"
-notes = "cargo update zstd-sys 2.0.16+zstd.1.5.7 -> 2.1.0+zstd.1.5.7 (minor); diff 17 files, +1033/-207 lines; build.rs changed: True; unsafe lines added: 2. Reviewed 2026-10-08 (diff scan + targeted read; NOT a line-by-line audit): build.rs adds an optional cmake backend behind a feature; cmake is already in the tree via aws-lc-sys."
 
 [[exemptions.zstd-sys]]
 version = "2.1.2+zstd.1.5.7"
