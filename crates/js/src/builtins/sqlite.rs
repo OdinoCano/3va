@@ -341,7 +341,7 @@ pub fn inject_sqlite(
                 }
             };
 
-            let cols: Vec<String> = stmt.column_names().iter().map(|s| s.to_string()).collect();
+            let cols: Vec<String> = stmt.column_names().map(|s| s.to_string()).collect();
             let mut rows = match stmt.query(params_refs.as_slice()) {
                 Ok(r) => r,
                 Err(e) => {
@@ -459,7 +459,7 @@ pub fn inject_sqlite(
                 }
             };
 
-            let cols: Vec<String> = stmt.column_names().iter().map(|s| s.to_string()).collect();
+            let cols: Vec<String> = stmt.column_names().map(|s| s.to_string()).collect();
             let mut rows = match stmt.query(params_refs.as_slice()) {
                 Ok(r) => r,
                 Err(e) => {

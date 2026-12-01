@@ -1398,6 +1398,14 @@ impl JsEngine {
                 let mut scope = scope.init();
                 let context = v8::Local::new(&scope, &context_global);
                 let mut scope = v8::ContextScope::new(&mut scope, context);
+                // Node drains microtasks at the end of each JS stack turn,
+                // before the next task. `eval()` doesn't checkpoint, so a
+                // callback queued with `queueMicrotask()` during eval must be
+                // drained here: otherwise a timer that is already due (fast
+                // normal build, or a slow ASan build) observes the state before
+                // the callback runs. Keep the checkpoint after the timers too,
+                // for microtasks queued by the timer callbacks themselves.
+                scope.perform_microtask_checkpoint();
                 builtins::timers::TimerManager::fire_pending(&mut scope, tm)?;
                 if builtins::http_server::dispatch_ready(&mut scope)? {
                     busy_since_hint = true;

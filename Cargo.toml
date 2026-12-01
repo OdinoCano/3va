@@ -73,11 +73,11 @@ p256 = { version = "0.14", features = ["pkcs8", "ecdsa", "getrandom"] }
 p384 = { version = "0.14", features = ["pkcs8", "ecdsa", "getrandom"] }
 md-5 = "0.10"
 notify = { version = "6", features = ["macos_fsevent"] }
-rusqlite = { version = "0.32", features = ["bundled"] }
+rusqlite = { version = "0.41", features = ["bundled"] }
 inferno = { version = "0.12", default-features = false, features = ["nameattr"] }
 hickory-resolver = "0.26"
 socket2 = "0.6"
-russh = { version = "0.64", features = ["ring"] }
+russh = { version = "0.65", features = ["ring"] }
 russh-sftp = "2.3"
 
 

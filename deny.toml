@@ -34,6 +34,11 @@ ignore = [
     # it's a direct dependency of the `v8` crate itself, not something we
     # can swap out. Not an active vulnerability, just unmaintained status.
     "RUSTSEC-2024-0436",
+    # chrono: unmaintained, no safe upgrade available. Used only for wall-clock
+    # timestamps in capability/audit records; also pulled in transitively by
+    # russh-sftp, so dropping our direct use would not clear the advisory.
+    # Not an active vulnerability. Revisit when russh-sftp moves off chrono.
+    "RUSTSEC-2026-0543",
 ]
 
 [licenses]

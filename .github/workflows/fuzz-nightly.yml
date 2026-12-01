@@ -66,6 +66,21 @@ jobs:
       - uses: taiki-e/install-action@v2
         with:
           tool: cargo-fuzz
+      - name: Prefetch the V8 prebuilt archive
+        # rusty_v8's build.rs downloads the release asset once with no retry;
+        # a transient 504 from GitHub used to fail every target in the matrix
+        # before any fuzz input ran. Fetch it once with curl retries and let
+        # the build script copy the local archive instead.
+        run: |
+          set -euo pipefail
+          version="$(awk '/^name = "v8"$/ { found = 1; next } found && /^version = / { gsub(/"/, "", $3); print $3; exit }' Cargo.lock)"
+          archive="librusty_v8_release_x86_64-unknown-linux-gnu.a.gz"
+          url="https://github.com/denoland/rusty_v8/releases/download/v${version}/${archive}"
+          dest="$RUNNER_TEMP/$archive"
+          curl --proto '=https' --tlsv1.2 --fail --location \
+            --retry 5 --retry-all-errors --retry-delay 5 \
+            --output "$dest" "$url"
+          echo "RUSTY_V8_ARCHIVE=$dest" >> "$GITHUB_ENV"
       - name: Seed the corpus from fuzz/seeds/<target>
         working-directory: fuzz
         run: |
