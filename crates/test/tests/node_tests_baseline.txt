@@ -508,7 +508,6 @@ test-http-client-override-global-agent.js
 test-http-client-parse-error.js
 test-http-client-path-toctou.js
 test-http-client-pipe-end.js
-test-http-client-reject-chunked-with-content-length.js
 test-http-client-reject-cr-no-lf.js
 test-http-client-reject-unexpected-agent.js
 test-http-client-req-error-dont-double-fire.js

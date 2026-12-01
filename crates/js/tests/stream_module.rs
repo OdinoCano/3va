@@ -813,7 +813,10 @@ async fn finished_callback_runs_after_finish_and_close() {
         target.emit('finish');
         seen.push('after-finish');
         target.emit('close');
-        setTimeout(function() { globalThis.__eos = seen.join(','); }, 5);
+        // A zero-delay timer makes the ordering explicit: Node (and 3va) must
+        // drain the microtask queued by finished() before any timer callback,
+        // even when eval() itself took long enough for the timer to be due.
+        setTimeout(function() { globalThis.__eos = seen.join(','); }, 0);
         "#,
     )
     .await
